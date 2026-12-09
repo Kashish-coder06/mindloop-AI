@@ -1,0 +1,94 @@
+{
+  "user_name": "Kashish",
+  "onboarding_completed": true,
+  "current_screen": "dashboard",
+  "monitored_apps": {
+    "Instagram (Reels)": {
+      "enabled": true,
+      "icon": "\ud83d\udcf8",
+      "color": "#E1306C"
+    },
+    "YouTube (Shorts)": {
+      "enabled": true,
+      "icon": "\u25b6\ufe0f",
+      "color": "#FF0000"
+    },
+    "Facebook (Reels)": {
+      "enabled": false,
+      "icon": "\ud83d\udc65",
+      "color": "#1877F2"
+    },
+    "TikTok (Shorts)": {
+      "enabled": true,
+      "icon": "\ud83c\udfb5",
+      "color": "#000000"
+    }
+  },
+  "permissions": {
+    "usage_access": true,
+    "display_over_apps": true,
+    "notifications": true
+  },
+  "mode": "Awareness Mode",
+  "limits": {
+    "daily_time_limit_min": 45,
+    "reel_limit": 100,
+    "break_duration_min": 5,
+    "strict_mode": false
+  },
+  "active_session": {
+    "is_active": true,
+    "app_name": "Instagram (Reels)",
+    "start_time": null,
+    "elapsed_seconds": 280,
+    "reels_count": 10,
+    "limit_reels": 20,
+    "ai_warning_triggered": false
+  },
+  "today_stats": {
+    "scroll_time_min": 24,
+    "reels_count": 156,
+    "breaks_count": 3,
+    "daily_goal_time_min": 45,
+    "daily_goal_reels": 100,
+    "streak_days": 3,
+    "ai_status": "Active"
+  },
+  "history": [
+    {
+      "time": "09:15 AM",
+      "app": "Instagram",
+      "duration": "12m",
+      "reels": 38,
+      "status": "Normal"
+    },
+    {
+      "time": "01:30 PM",
+      "app": "YouTube",
+      "duration": "10m",
+      "reels": 25,
+      "status": "Normal"
+    },
+    {
+      "time": "05:45 PM",
+      "app": "TikTok",
+      "duration": "10m",
+      "reels": 32,
+      "status": "Break Taken"
+    },
+    {
+      "time": "09:20 PM",
+      "app": "Instagram",
+      "duration": "8m",
+      "reels": 18,
+      "status": "In Progress"
+    }
+  ],
+  "settings": {
+    "ai_assistant_enabled": true,
+    "notifications_enabled": true,
+    "warning_frequency": "Standard (Context-Aware)",
+    "overlay_transparency": 90,
+    "pause_monitoring": false
+  }
+}
